@@ -1,0 +1,143 @@
+{
+  "updated_at": "2026-12-07",
+  "total_count": 2,
+  "products": [
+    {
+      "id": "beplain_mung_bean_ph_balanced_cleansing_foam",
+      "category": "cleanser",
+      "brand": "BEPLAIN",
+      "name_en": "Mung Bean pH-Balanced Cleansing Foam",
+      "name_id": "Mung Bean pH-Balanced Cleansing Foam",
+      "summary_en": "Mild amino-acid foam cleanser that purifies pores without dryness",
+      "summary_id": "Mild amino-acid foam cleanser that purifies pores without dryness",
+      "key_ingredient": "Mung Bean Extract + Amino Acid Surfactants",
+      "image_url": "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=500&q=80",
+      "bottle_shape": "tube",
+      "recommended_skin_types": [
+        "combo",
+        "sensitive",
+        "oily"
+      ],
+      "target_concerns": [
+        "pores",
+        "blackheads",
+        "acne",
+        "texture"
+      ],
+      "ingredients": [
+        "Glycerin",
+        "Phaseolus Radiatus Seed Extract",
+        "Sodium Cocoyl Glycinate",
+        "Allantoin"
+      ],
+      "is_halal": true,
+      "has_retinol": false,
+      "has_strong_acid": false,
+      "rating": 4.88,
+      "review_count": 34200,
+      "peer_votes": {
+        "oily": 0,
+        "combo": 0,
+        "sensitive": 0,
+        "dry": 0
+      },
+      "peer_quote_en": "Mild amino-acid foam cleanser that purifies pores without dryness",
+      "peer_quote_id": "Mild amino-acid foam cleanser that purifies pores without dryness",
+      "pros_topics": {},
+      "cons_topics": {},
+      "price_range_id": "~Rp 145.000",
+      "price_range_global": "~$14.50",
+      "offers_id": [
+        {
+          "store_name": "Shopee Mall (beplain Official)",
+          "badge": "OFFICIAL • BEST PRICE",
+          "price_text": "~Rp 145.000",
+          "promo_code": "KGLOWID10",
+          "discount_note": "Resmi BPOM Indonesia",
+          "affiliate_url": "https://shopee.co.id/search?keyword=beplain%20Mung%20Bean",
+          "is_best_price": true
+        }
+      ],
+      "offers_global": [
+        {
+          "store_name": "YesStyle Official",
+          "badge": "BESTSELLER + EXTRA OFF",
+          "price_text": "~$14.50",
+          "promo_code": "KGLOW10",
+          "discount_note": "Auto-copy code for extra discount",
+          "affiliate_url": "https://www.yesstyle.com",
+          "is_best_price": true
+        }
+      ]
+    },
+    {
+      "id": "torriden_dive_in_low_molecular_hyaluronic_acid_serum",
+      "category": "serum",
+      "brand": "TORRIDEN",
+      "name_en": "DIVE-IN Low Molecular Hyaluronic Acid Serum",
+      "name_id": "DIVE-IN Low Molecular Hyaluronic Acid Serum",
+      "summary_en": "Low-molecular hyaluronic serum for fast inner hydration without stickiness",
+      "summary_id": "Low-molecular hyaluronic serum for fast inner hydration without stickiness",
+      "key_ingredient": "5D Complex Hyaluronic Acid + Panthenol",
+      "image_url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=500&q=80",
+      "bottle_shape": "tube",
+      "recommended_skin_types": [
+        "dry",
+        "combo",
+        "oily",
+        "sensitive"
+      ],
+      "target_concerns": [
+        "dehydration",
+        "dullness",
+        "redness"
+      ],
+      "ingredients": [
+        "Water",
+        "Butylene Glycol",
+        "Sodium Hyaluronate",
+        "Panthenol",
+        "Allantoin"
+      ],
+      "is_halal": true,
+      "has_retinol": false,
+      "has_strong_acid": false,
+      "rating": 4.86,
+      "review_count": 37900,
+      "peer_votes": {
+        "oily": 0,
+        "combo": 0,
+        "sensitive": 0,
+        "dry": 0
+      },
+      "peer_quote_en": "Low-molecular hyaluronic serum for fast inner hydration without stickiness",
+      "peer_quote_id": "Low-molecular hyaluronic serum for fast inner hydration without stickiness",
+      "pros_topics": {},
+      "cons_topics": {},
+      "price_range_id": "~Rp 179.000",
+      "price_range_global": "~$15.80",
+      "offers_id": [
+        {
+          "store_name": "Shopee Mall (Torriden Official)",
+          "badge": "OFFICIAL • BEST PRICE",
+          "price_text": "~Rp 179.000",
+          "promo_code": "KGLOWID10",
+          "discount_note": "Resmi BPOM Indonesia",
+          "affiliate_url": "https://shopee.co.id/search?keyword=Torriden%20Dive%20In",
+          "is_best_price": true
+        }
+      ],
+      "offers_global": [
+        {
+          "store_name": "YesStyle Official",
+          "badge": "BESTSELLER + EXTRA OFF",
+          "price_text": "~$15.80",
+          "promo_code": "KGLOW10",
+          "discount_note": "Auto-copy code for extra discount",
+          "affiliate_url": "https://www.yesstyle.com",
+          "is_best_price": true
+        }
+      ]
+    }
+  ]
+}
