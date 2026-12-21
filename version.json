@@ -1,8 +1,8 @@
 {
- "version": "2026-12-16.2238",
+ "version": "2026-12-21.2049",
  "schema": 1,
  "file": "kglow_catalog.json",
  "count": 594,
- "bytes": 1690461,
- "sha256": "066418a5b9ea1f13e3ce20b6965c15a50087c6b813247de426dea4e988dbb1bf"
+ "bytes": 1738582,
+ "sha256": "60a3990b611f433cdfcb6cd510e64fab15dc556a268727d4544e7a153d445a7e"
 }
